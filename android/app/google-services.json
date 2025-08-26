@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1081312137927",
+    "project_id": "sfv-prod",
+    "storage_bucket": "sfv-prod.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1081312137927:android:b935da7cdb135181c064e2",
+        "android_client_info": {
+          "package_name": "com.example.sfv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARJGcwZy0716QuTrw6nyv5_ZLssNV5Crw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
